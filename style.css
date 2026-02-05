@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #7bc3c4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+H1{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.input-box {
+    display: flex;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 3px;
+    
+}
+
+button {
+    padding: 8px 12px;
+    color: white;
+    background: #ff3939;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+li input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    accent-color: #007bff;
+    cursor: pointer;
+}
+
+li span {
+    flex: 1;
+    word-break: break-word;
+    overflow-wrap:break-word;
+    line-height: 1.4;
+}
+
+li button {
+  flex-shrink: 0;
+  padding: 5px 8px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.edit-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px;
+  font-size: 14px;
+}
+
+.edit-save {
+    background-color: rgb(214, 214, 0);
+}
+
